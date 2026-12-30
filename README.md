@@ -8,6 +8,7 @@ The website of Pale Raven, an independent game studio: **https://paleraven0.gith
 |---|---|
 | Studio home | https://paleraven0.github.io |
 | Chain Away privacy policy | https://paleraven0.github.io/chainaway/privacy/ |
+| Pof Adaları / Puddle Huddle privacy policy | https://paleraven0.github.io/pofadalari/privacy/ |
 
 ## Games
 
